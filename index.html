@@ -341,8 +341,8 @@
             <form id="myForm" action="https://getform.io/f/bkkpzprb" method="POST">
               <input type="text" name="nome" placeholder="Nome Completo" required />
               <input type="email" name="email" placeholder="Email" required />
-              <input type="text" name="telefone" placeholder="Telefone" />
-              <input type="text" name="mensagem" placeholder="Mensagem" class="message_input" />
+              <input type="text" name="telefone" placeholder="Telefone" required />
+              <input type="text" name="mensagem" placeholder="Mensagem" class="message_input" required />
               <div class="btn-box">
                 <button type="submit">
                   Enviar
@@ -501,7 +501,7 @@
             <a href="https://maps.app.goo.gl/Cfn7t7ynNp5SZGan8" target="_blank">
               <i class="fa fa-map-marker" aria-hidden="true"></i>
               <span>
-                Rua Bicuíba, 55, Edf. Viva, Sala 4, Patamares, Salvador - BA
+                Rua Bicuíba, 55, Edf. Viva, Sl 4, Patamares, Salvador - BA
               </span>
             </a>
             <a href="https://wa.me/5571983839559" target="_blank">
@@ -535,6 +535,9 @@
 
   <!-- end info_section -->
 
+  <div class="whatsapp">
+    <a href="https://wa.me/557198383-9559" target="_blank"><img class="image" src="images/whatsapp-gif.gif" alt="whatsapp Rockers"></a>
+  </div>
 
   <!-- footer section -->
   <footer class="container-fluid footer_section">
@@ -542,7 +545,7 @@
       <div class="col-md-7 col-lg-5 mx-auto">
         <p>
           &copy; <span id="displayYear"></span> Todos os direitos reservados por
-          <a href="https://www.webtips.com" target="_blank">Web Tips</a>
+          <a href="https://www.webtips.com" target="_blank"><span class="emphasis">Web Tips</span></a>
         </p>
       </div>
     </div>
@@ -562,11 +565,12 @@
 
   form.addEventListener('submit', function(e) {
     // opcional: prevenir envio automático se quiser usar fetch/AJAX
-    // e.preventDefault(); 
+    e.preventDefault(); 
 
     // Espera um pouquinho para garantir envio e então limpa
     setTimeout(() => {
       form.reset(); // limpa todos os campos
+      alert("Obrigado por entrar em contato!")
     }, 500);
   });
 </script>

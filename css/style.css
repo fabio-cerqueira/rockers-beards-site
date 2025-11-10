@@ -91,6 +91,7 @@ a:focus {
 a:hover,
 a:focus {
   color: initial;
+  font-weight: bold;
 }
 
 .btn,
@@ -647,7 +648,6 @@ a:focus {
 /* footer section*/
 .footer_section {
   background-color: #333333;
-  position: relative;
 }
 .footer_section p {
   border-top: 1px solid #ffffff;
@@ -659,4 +659,19 @@ a:focus {
 }
 .footer_section p a {
   color: inherit;
+}
+.footer_section p a .emphasis {
+  color: #f59003;
+  font-weight: bold;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 5px;
+  right: 15px;
+  text-align: end;
+}
+
+.whatsapp img {
+  width: 35%;
 }/*# sourceMappingURL=style.css.map */

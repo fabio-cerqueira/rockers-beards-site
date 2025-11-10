@@ -57,12 +57,37 @@
 @media (max-width: 480px) {}
 
 @media (max-width: 420px) {
+  
   .slider_section .detail_box h1 {
     font-size: 2rem;
 }
+
+  .timing_container {
+
+    .box {
+      text-align: center;
+      margin: 25px 10px 0;
+      border: 5px solid $white;
+      border-radius: 100%;
+      width: 150px;
+      height: 150px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba($color: #000000, $alpha: .5);
+    
+      h6 {
+        font-size: 15px;
+        color: $primary2;
+      }
+    }
+  }
 }
 
-@media (max-width: 376px) {}
+@media (max-width: 376px) {
+  
+}
 
 @media (min-width: 1200px) {
   .container {
